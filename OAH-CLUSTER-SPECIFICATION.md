@@ -21,4 +21,4 @@ Must have a requirements.yml in the each vm folder
 
 
 OAH CLUSTER must have VagrantFile,in vagrant folder ,  
-DockerFile  in docker folder and a raw install.sh in top level ove-cluster root folder
+DockerFile  in docker folder and a raw install.sh in top level oah-cluster root folder
