@@ -4,7 +4,7 @@
 
 OAH is a vendor neutral environment provision approach that enables rapid development and prototyping of open source solution. 
 
-OAH encourages experimenting freely with open source application on frugal open hardware like Raspberry pi cluster and also helps easy migration of cloud deployments back to frugal physical hardware where this is feasible.
+OAH encourages experimenting freely with open source application on frugal open hardware like Raspberry pi cluster and also helps easy migration of cloud deployments back to frugal physical hardware where it is feasible.
 
 # Summary of Key Features
 
