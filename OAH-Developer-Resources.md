@@ -19,3 +19,6 @@
 #### [How to make a new OAH pi vm](Making_a_new_OAH_PI_VM)
 
 #### [How to make a new OAH cluster](Making_a_new_OAH_Cluster)
+
+#### [What is the difference between host , client and remote mode of operation of OAH](Difference_Operation_Modes_Of_OAH)
+
