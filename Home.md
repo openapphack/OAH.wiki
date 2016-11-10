@@ -69,6 +69,11 @@ Instruction
   visit [oah-installer](http://github.com/openapphack/oah-installer)
 
 
+Link to [OAH User Guide](OAH_User_Guide)
+
+### [OAH COOK BOOK ](OAH_Cook_Book) 
+
+
 ## License 
 
 MIT/BSD.
