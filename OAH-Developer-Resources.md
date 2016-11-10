@@ -1,4 +1,4 @@
-### This page has a list of "**how to** & **What is** links" for OAH developers
+### This page has a list of "~~how to~~ & ~~What is~~ links" for new and seasoned OAH developers
 
 #### [How to setup your OAH Environment](Step_by_Step_Setting_Up_OAH_Environment)
 
