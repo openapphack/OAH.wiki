@@ -20,5 +20,11 @@
 
 #### [How to make a new OAH cluster](Making_a_new_OAH_Cluster)
 
+### Know more about OAH few "What is" questions.
+
+#### [What is an OAH Script](OAH_Scripts)
+
+#### [What is OAH Launcher and Launcher Plugin](OAH_Launcher)
+
 #### [What is the difference between host , client and remote mode of operation of OAH](Difference_Operation_Modes_Of_OAH)
 
