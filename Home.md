@@ -26,7 +26,11 @@ Visit this link [Features](Features) for the detailed description.
 
 [OAH VM Specification](OAH-VM-SPECIFICATION)
 
+[OAH PI VM Specification](OAH-PI-VM-SPECIFICATION)
+
 [OAH CLUSTER Specification](OAH-CLUSTER-SPECIFICATION)
+
+[OAH PI CLUSTER Specification](OAH-PI-CLUSTER-SPECIFICATION)
 
 [OAH components](OAH-components)
  
