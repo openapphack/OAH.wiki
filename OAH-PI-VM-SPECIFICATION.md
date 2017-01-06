@@ -28,9 +28,12 @@ OAH PI VM git repository will have the following naming convention OAH-XXXX-PI-V
 OAH PI VM provisioning folder must have playbook
 
 - oah-install.yml, # playbook to install vm
+- oah-update.yml, # Playbook to update vm
 - oah-reset.yml , # Playbook to reset vm
 - oah-remove.yml , # Playbook to remove vm
-- oah-requirements.yml, Requirements yaml to install required roles 
+- oah-validate.yml , # Playbook to validate vm
+
+- oah-requirements.yml, # Requirements yaml to install required roles 
 
 OAH PI VM can optionally have VagrantFile,in {OAH_ENV_ROOT}/host/vagrant folder ,  
 
