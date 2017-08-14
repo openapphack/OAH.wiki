@@ -4,7 +4,7 @@
 
 #### [How to setup your OAH development environment](Setting_up_OAH_dev_env)
 
-#### [How to setup your OAH shell development environment](Setting_up_OAH_Shell_dev_environment)
+
 
 ### Advanced Topics for OAH Developers with Knowledge of Ansible and Vagrant.
 
@@ -16,15 +16,20 @@
 
 #### [How to validate a OAH Environment](Validate_an_OAH_Environment)
 
-### Know more about OAH few "What is" questions.
+Few more How-to-s to be added later are listed below 
+
+### Know more about OAH few "What is" & related "how-to-s" questions.
 
 #### [What is an OAH Script](OAH_Scripts)
 
+#### [How to setup your OAH shell development environment](Setting_up_OAH_Shell_dev_environment)
+
 #### [What is OAH Launcher and Launcher Plugin](OAH_Launcher)
 
-#### [What is the difference between host , client and remote mode of operation of OAH](Difference_Operation_Modes_Of_OAH)
+#### [How to setup your OAH Launcher development environment](Setting_up_OAH_Launcher_dev_environment)
 
-Few more How-to-s to be added later are listed below 
+
+#### [What is the difference between host , client and remote mode of operation of OAH](Difference_Operation_Modes_Of_OAH)
 
 ### On Clustering and using multiple Environments 
 
