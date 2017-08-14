@@ -4,8 +4,6 @@
 
 #### [How to setup your OAH development environment](Setting_up_OAH_dev_env)
 
-
-
 ### Advanced Topics for OAH Developers with Knowledge of Ansible and Vagrant.
 
 #### [How to make a new OAH role](Making_a_new_OAH_Role)
@@ -39,7 +37,7 @@ Few more How-to-s to be added later are listed below
 
 ### On OAH Enterprise
 
-#### [How to prepare a base box for OAH] (Preparing_OAH_Base-Box)
+#### [How to prepare a base box for OAH](Preparing_OAH_Base-Box)
 
 ### Few OAH environment examples:
 
