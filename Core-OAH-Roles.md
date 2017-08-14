@@ -22,7 +22,7 @@ iii.	Initialize oah_env_user_group
 
 iv.	Validate oah_env_user 
 
-        1.	Prompt for oah_env_user unique tokens (gitlab token) in case of oah install ,oah update, oah validate , oah remove and oah reset
+        1.	Prompt for oah_env_user unique tokens (gitlab token) in case of oah install/oah use ,oah update, oah validate , oah remove and oah reset
 
 v.	Add validated user to oah_env_user_group (linux user group), if the group was not present previously.
 
